@@ -1,0 +1,41 @@
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+target/
+build/
+dist/
+
+# Kubernetes temporary files
+*.kubeconfig
+kubeconfig
+*.secret.yaml
+secrets/
+
+# Terraform files (if added later)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
